@@ -48,7 +48,7 @@ git push origin master # git push <remote> <branch>
 
 # Once the pull request is accepted, make sure that your "origin" is synched with "upstream" 
 git fetch upstream
-get checkout master
+git checkout master
 git merge upstream/master
 git push origin master
 ```
